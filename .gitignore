@@ -1,0 +1,26 @@
+# 构建 / 分发 / 验证产物
+build/
+dist/
+artifacts/
+
+# 运行数据（个人配置、日志、识别记录、浏览器 profile）
+个人配置/
+运行记录/
+quizdom/
+quizcalib/
+browser-profile/
+*.log
+*.jsonl
+crash-*.log
+
+# 压缩包 / 二进制
+*.zip
+*.exe
+*.dll
+
+# 编辑器 / 本地状态
+.vs/
+.vscode/
+*.user
+*.suo
+.dsh-code-guard*
